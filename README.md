@@ -1,3 +1,5 @@
+![make.fun](https://make.fun/badge/best-open-world-game-20261224-0000.svg)
+
 # Aurelia Vale — an open-world adventure
 
 A complete, original open-world game in plain HTML5 canvas: no libraries, no
